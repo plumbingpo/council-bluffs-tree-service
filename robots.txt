@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://councilbluffstreeservice.com/sitemap.xml
